@@ -1,0 +1,340 @@
+<!html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMOS Production - One Station, All Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        accent: '#FF7A00',
+                        dark: '#0B0B0B',
+                        surface: '#121212',
+                        'surface-light': '#1A1A1A'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                        heading: ['Cabinet Grotesk', 'Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 25s linear infinite;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0B0B0B;
+            color: #FFFFFF;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden selection:bg-accent selection:text-white">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-dark/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-10 h-20 flex justify-between items-center">
+            <a href="#" class="flex items-center h-full group">
+    <!-- Thay đường dẫn ảnh logo của cậu vào chỗ src này nhé -->
+               <img src="ảnh.png/logo.png" 
+                    alt="COMOS Production Logo" 
+                    class="h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105" />
+            </a>            <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-wide uppercase">
+                <a href="#about" class="hover:text-accent transition-colors">Về chúng tôi</a>
+                <a href="#works" class="hover:text-accent transition-colors">Dự án</a>
+                <a href="#services" class="hover:text-accent transition-colors">Dịch vụ</a>
+                <a href="#contact" class="hover:text-accent transition-colors">Liên hệ</a>
+            </nav>
+            <a href="#contact" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 bg-accent hover:bg-accent/90 text-white text-sm font-semibold rounded-full transition-all transform hover:scale-105">
+                Hợp tác ngay
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-neutral-900 via-dark to-dark">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1920&q=80')] opacity-10 bg-cover bg-center mix-blend-luminosity"></div>
+        <div class="max-w-7xl mx-auto px-6 text-center relative z-10 py-12">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold tracking-widest text-accent uppercase mb-6">
+                <span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span> One Station - All Solutions
+            </span>
+            <h1 class="text-4xl sm:text-6xl md:text-8xl font-black tracking-tight uppercase leading-none mb-8">
+                WE ARE<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent to-amber-500">COMOS PRODUCTION</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-gray-400 text-base md:text-xl font-light leading-relaxed mb-12">
+                COMOS tiên phong là Production House đầu tiên tại thị trường mang thế mạnh sản xuất tích hợp cùng hệ sinh thái đa dịch vụ và giải pháp tối ưu cho khách hàng.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#works" class="w-full sm:w-auto px-8 py-4 bg-white text-dark hover:bg-accent hover:text-white font-bold rounded-full transition-all text-center uppercase tracking-wide shadow-lg">
+                    Xem dự án nổi bật
+                </a>
+                <a href="#about" class="w-full sm:w-auto px-8 py-4 bg-transparent border border-white/20 hover:border-white text-white font-bold rounded-full transition-all text-center uppercase tracking-wide">
+                    Khám phá năng lực
+                </a>
+            </div>
+        </div>
+        
+        <!-- Bottom Overlay Shadow -->
+        <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-dark to-transparent"></div>
+    </section>
+
+    <!-- MARQUEE RUNNING TEXT -->
+    <div class="py-6 bg-surface-light border-y border-white/5 overflow-hidden flex whitespace-nowrap">
+        <div class="flex space-x-12 animate-marquee text-sm font-black tracking-widest text-white/40 uppercase">
+            <span>• PRODUCTION</span>
+            <span>• MEDIA</span>
+            <span>• EVENT</span>
+            <span>• E-COMMERCE</span>
+            <span>• MARCOM</span>
+            <span>• ONE STATION ALL SOLUTIONS</span>
+            <!-- Duplicate for infinite effect -->
+            <span>• PRODUCTION</span>
+            <span>• MEDIA</span>
+            <span>• EVENT</span>
+            <span>• E-COMMERCE</span>
+            <span>• MARCOM</span>
+            <span>• ONE STATION ALL SOLUTIONS</span>
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 border-b border-white/5 bg-dark">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-4">
+                    <span class="text-accent text-xs font-bold tracking-widest uppercase block mb-4">// WHO WE ARE</span>
+                    <h2 class="text-3xl md:text-5xl font-black uppercase text-white leading-tight">
+                        We are creators,<br>dreamers, and<br>executors.
+                    </h2>
+                </div>
+                <div class="lg:col-span-8 space-y-6">
+                    <p class="text-gray-400 text-lg font-light leading-relaxed">
+                        <strong class="text-white font-semibold">COMOS Production</strong> chuyên nghiệp trong lĩnh vực tổ chức sự kiện và giải pháp truyền thông tích hợp, với sứ mệnh mang đến những trải nghiệm ấn tượng, khác biệt và đầy cảm hứng cho khách hàng, đối tác và cộng đồng.
+                    </p>
+                    <p class="text-gray-400 text-lg font-light leading-relaxed">
+                        Chúng tôi không chỉ là một Production House, mà còn đồng hành như một đối tác chiến lược, đặt hiệu quả và sự hài lòng của khách hàng làm trung tâm trong mọi hoạt động.
+                    </p>
+                    
+                    <!-- Stats Grid -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 pt-8 border-t border-white/10">
+                        <div>
+                            <div class="text-3xl md:text-5xl font-black text-accent mb-1">05+</div>
+                            <div class="text-xs text-gray-500 uppercase tracking-wider">Mảng dịch vụ cốt lõi</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl md:text-5xl font-black text-white mb-1">100%</div>
+                            <div class="text-xs text-gray-500 uppercase tracking-wider">Cam kết chất lượng đầu ra</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl md:text-5xl font-black text-white mb-1">2026</div>
+                            <div class="text-xs text-gray-500 uppercase tracking-wider">Bứt phá xu hướng mới</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKS SECTION (FIXED GAP VERSION) -->
+    <section id="works" class="py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-4">
+                <div>
+                    <span class="text-accent text-xs font-bold tracking-widest uppercase block mb-4">// FEATURED WORKS</span>
+                    <h2 class="text-3xl md:text-5xl font-black uppercase text-white">Dự án tiêu biểu</h2>
+                </div>
+            </div>
+
+            <!-- Responsive Grid System with controlled gap and margins -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-10">
+                
+                <!-- Project 1 -->
+                <div class="group cursor-pointer block">
+                    <div class="w-full aspect-[4/5] bg-neutral-900 overflow-hidden mb-4 rounded-xl relative border border-white/5 shadow-xl">
+                        <img src="ảnh.png/media.png" alt="Commercial Video" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <span class="text-xs uppercase tracking-widest bg-white text-dark px-4 py-2 rounded-full font-semibold"></span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start px-1">
+                        <div>
+                            <h3 class="font-heading text-xl font-bold uppercase group-hover:text-accent transition-colors duration-300 text-white">MEDIA</h3>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">LIVESTREAM | QUAY | DỰNG | PHOTOGRAPHY</p>
+                        </div>
+                        <span class="text-gray-600 font-heading text-sm font-bold">2026</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 (Fix: md:mt-24 changed to md:mt-6 to eliminate the massive blank gap) -->
+                <div class="group cursor-pointer block md:mt-6">
+                    <div class="w-full aspect-[4/5] bg-neutral-900 overflow-hidden mb-4 rounded-xl relative border border-white/5 shadow-xl">
+                        <img src="ảnh.png/produc.png" alt="Fashion Photography" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <span class="text-xs uppercase tracking-widest bg-white text-dark px-4 py-2 rounded-full font-semibold"></span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start px-1">
+                        <div>
+                            <h3 class="font-heading text-xl font-bold uppercase group-hover:text-accent transition-colors duration-300 text-white">PRODUCTION</h3>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">Set design | Decoration | Studio Renting</p>
+                        </div>
+                        <span class="text-gray-600 font-heading text-sm font-bold">2025</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group cursor-pointer block">
+                    <div class="w-full aspect-[4/5] bg-neutral-900 overflow-hidden mb-4 rounded-xl relative border border-white/5 shadow-xl">
+                        <img src="ảnh.png/event.png" alt="Livestream Campaign" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <span class="text-xs uppercase tracking-widest bg-white text-dark px-4 py-2 rounded-full font-semibold"></span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start px-1">
+                        <div>
+                            <h3 class="font-heading text-xl font-bold uppercase group-hover:text-accent transition-colors duration-300 text-white"> EVENT </h3>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">EVENT ORGANIZE | EVENT MANAGEMENT | ONLINE/ HYBRID EVENT</p>
+                        </div>
+                        <span class="text-gray-600 font-heading text-sm font-bold">2026</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="group cursor-pointer block md:mt-6">
+                    <div class="w-full aspect-[4/5] bg-neutral-900 overflow-hidden mb-4 rounded-xl relative border border-white/5 shadow-xl">
+                        <img src="ảnh.png/portfolio4.png" alt="Marcom Event" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80 group-hover:opacity-100">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark/90 via-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <span class="text-xs uppercase tracking-widest bg-white text-dark px-4 py-2 rounded-full font-semibold"></span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start px-1">
+                        <div>
+                            <h3 class="font-heading text-xl font-bold uppercase group-hover:text-accent transition-colors duration-300 text-white">E - COMMERCE</h3>
+                            <p class="text-xs text-gray-500 uppercase tracking-wider mt-1">E-COMMERCE SOLUTIONS | AFFILIATE PROGRAM | BOOKING HOST</p>
+                        </div>
+                        <span class="text-gray-600 font-heading text-sm font-bold">2025</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION (Fix: py-32 changed to py-16 to tighten vertical flow between sections) -->
+    <section id="services" class="py-16 border-b border-white/5 bg-dark">
+        <div class="max-w-7xl mx-auto px-6">
+            <span class="text-accent text-xs font-bold tracking-widest uppercase block mb-4">// CAPABILITIES</span>
+            <h2 class="text-3xl md:text-5xl font-black uppercase text-white mb-16">WHAT WE DO BEST</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Service 1 -->
+                <div class="p-8 bg-surface-light rounded-2xl border border-white/5 hover:border-accent/30 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent font-bold text-xl mb-6 group-hover:bg-accent group-hover:text-white transition-all">01</div>
+                    <h3 class="text-xl font-bold uppercase text-white mb-4">Production</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Sản xuất phim doanh nghiệp, TVC quảng cáo, MV ca nhạc và hình ảnh thương mại cao cấp với trang thiết bị chuẩn điện ảnh.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="p-8 bg-surface-light rounded-2xl border border-white/5 hover:border-accent/30 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent font-bold text-xl mb-6 group-hover:bg-accent group-hover:text-white transition-all">02</div>
+                    <h3 class="text-xl font-bold uppercase text-white mb-4">Media</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Lập kế hoạch hoạch định truyền thông, quản lý và tối ưu hóa sự hiện diện của thương hiệu trên các nền tảng số đa kênh.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="p-8 bg-surface-light rounded-2xl border border-white/5 hover:border-accent/30 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent font-bold text-xl mb-6 group-hover:bg-accent group-hover:text-white transition-all">03</div>
+                    <h3 class="text-xl font-bold uppercase text-white mb-4">Event</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Tổ chức sự kiện, họp báo, lễ ra mắt sản phẩm với kịch bản sáng tạo ấn tượng và kỹ thuật điều phối sân khấu không tì vết.
+                    </p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="p-8 bg-surface-light rounded-2xl border border-white/5 hover:border-accent/30 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent font-bold text-xl mb-6 group-hover:bg-accent group-hover:text-white transition-all">04</div>
+                    <h3 class="text-xl font-bold uppercase text-white mb-4">E-Commerce</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Giải pháp livestream bán hàng trọn gói, thiết kế tối ưu hóa giao diện cửa hàng và tăng tỷ lệ chuyển đổi đơn hàng thực tế.
+                    </p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="p-8 bg-surface-light rounded-2xl border border-white/5 hover:border-accent/30 transition-all group">
+                    <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent font-bold text-xl mb-6 group-hover:bg-accent group-hover:text-white transition-all">05</div>
+                    <h3 class="text-xl font-bold uppercase text-white mb-4">Marcom</h3>
+                    <p class="text-gray-400 text-sm font-light leading-relaxed">
+                        Tư vấn chiến lược tiếp thị tổng thể, tích hợp định vị thương hiệu mang tính tâm lý học hành vi người tiêu dùng sâu sắc.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24 bg-dark relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-accent text-xs font-bold tracking-widest uppercase block mb-4">// GET IN TOUCH</span>
+                    <h2 class="text-4xl md:text-6xl font-black uppercase text-white leading-none mb-6">Let's create<br>something major.</h2>
+                    <p class="text-gray-400 font-light text-base md:text-lg mb-8 max-w-md">
+                        Bạn đã sẵn sàng để bứt phá doanh số và nâng tầm thương hiệu cùng COMOS? Hãy liên hệ qua Gmail hoặc sdt ngay và chúng tôi sẽ phản hồi trong vòng 24 giờ làm việc.
+                    </p>
+                    
+                    <div class="space-y-4 text-sm text-gray-400 font-light">
+                        <div class="flex items-center gap-3">
+                            <span class="text-accent font-bold">✉️</span> admin@comos-pro.vn | tai.le@comos-pro.vn
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="text-accent font-bold">📞</span> 0794.987.722 | 0327.955.558
+                        </div>
+                         <div class="flex items-center gap-3">
+                            <span class="text-accent font-bold">📍</span> 375-377 Đường Nguyễn Thái Bình, Phường 12, Quận Tân Bình, TP.HCM
+                        </div>
+
+                    </div>
+                </div>
+                <!-- CỘT BÊN PHẢI: Chèn trực tiếp tấm ảnh đồ họa từ ảnh image_e856f9.png -->
+        <div class="w-full flex justify-center lg:justify-end">
+            <div class="relative rounded-2xl overflow-hidden border border-white/5 shadow-2xl bg-[#0c0704] transition-all duration-500 hover:border-orange-500/20 group">
+                <!-- Cập nhật đường dẫn tệp ảnh của cậu vào phần src dưới đây nhé -->
+                <img src="ảnh.png/banner.png" 
+                     alt="COMOS Identity Graphic" 
+                     class="w-full h-auto object-cover max-w-md lg:max-w-full transition-transform duration-700 group-hover:scale-[1.02]" />
+                <!-- Hiệu ứng viền sáng nhẹ phủ lên bề mặt ảnh khi đưa chuột vào -->
+                <div class="absolute inset-0 bg-gradient-to-t from-orange-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <!-- FOOTER -->
+    <footer class="py-8 bg-neutral-900 border-t border-white/5 text-center text-xs text-gray-600">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 COMOS. All Rights Reserved.</p>
+            <p class="uppercase tracking-widest text-gray-500 font-semibold">One Station - All Solutions</p>
+        </div>
+    </footer>
+
+</body>
+</html>
